@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Embedding Audio</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #222;
+      line-height: 1.7;
+    }
+    nav#topmenu ul {
+      list-style: none;
+      background-color: #444;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    nav#topmenu li {
+      display: inline-block;
+      padding: 14px 18px;
+    }
+    nav#topmenu a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 18px;
+    }
+    main {
+      max-width: 820px;
+      margin: 32px auto;
+      padding: 0 24px;
+    }
+    footer {
+      background: #444;
+      color: #fff;
+      text-align: center;
+      padding: 16px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <nav id="topmenu">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="tutorials.html">Tutorials</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="newsletter.html">Newsletter</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Audio</h1>
+    <audio controls preload="metadata">
+      <source src="horse.mp3" type="audio/mpeg">
+    
+    </audio>
+  </main>
+  <body>
+    <main>
+    <h1>Embedding Video</h1>
+    <video controls preload="metadata" width="640">
+      <source src="shuttle.mp4" type="video/mp4">
+      <source src="shuttle.ogg" type="video/ogg">
+      Trình duyệt của bạn không hỗ trợ thẻ video HTML5.
+    </video>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tạ Thị Lan Anh</p>
+  </footer>
+</body>
+</html>
